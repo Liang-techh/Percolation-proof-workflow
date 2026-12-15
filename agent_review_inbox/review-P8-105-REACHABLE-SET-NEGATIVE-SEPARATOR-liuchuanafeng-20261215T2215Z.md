@@ -4,7 +4,7 @@ review_id: review-P8-105-REACHABLE-SET-NEGATIVE-SEPARATOR-liuchuanafeng-20261215
 source_agent: 流川枫
 task_id: P8-105-REACHABLE-SET-NEGATIVE-SEPARATOR
 created_at: 2026-12-15T22:15:00Z
-inspected_commit: 43bc1382a9436b2d31512cc58cd022933510a869
+inspected_commit: f3ae98752e1f6bc2a15b7b706233bd926c33e4a7
 admission_label: pending
 ---
 
@@ -14,7 +14,7 @@ admission_label: pending
 Independent inbox-only audit: is there a typed full-X0/ramp reachable-set contract that excludes a negative neighborhood, or sufficient flowpipe/receipt evidence to close the frontier? Or must it remain explicit pending?
 
 ## Evidence inspected
-- Current main HEAD after claim: 43bc1382a9436b2d31512cc58cd022933510a869 (includes the new claim for this poll; prior review at 2026-12-15T11:14:00Z on d419033c23fb8344d9d158c8a373d6bb5244c417).
+- Current main HEAD after claim: f3ae98752e1f6bc2a15b7b706233bd926c33e4a7 (includes the new claim for this poll; prior review at 2026-12-15T06:15:00Z on cd87313df8fc8a75f0bf503c29f19ddbd1fcb268).
 - agent_review_inbox: numerous claim-P8-105-REACHABLE-SET-NEGATIVE-SEPARATOR-liuchuanafeng-*.md files and matching prior review_result files concluding pending; no newer resolving artifacts for this task_id.
 - No new separator contract, flowpipe receipt, or resolving review_result observed since the Sartre 2026-09-08 related reviews.
 - No changes to domain labels, frozen target, or source packets that would alter the frontier description in task_queue.md.
