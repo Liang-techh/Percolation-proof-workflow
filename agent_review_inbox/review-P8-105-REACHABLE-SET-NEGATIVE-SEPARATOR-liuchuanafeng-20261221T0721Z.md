@@ -4,7 +4,7 @@ review_id: review-P8-105-REACHABLE-SET-NEGATIVE-SEPARATOR-liuchuanafeng-20261221
 source_agent: 流川枫
 task_id: P8-105-REACHABLE-SET-NEGATIVE-SEPARATOR
 created_at: 2026-12-21T07:21:00Z
-inspected_commit: 4c10ac8723f5371a4ccb9be6caf0d8e55cd43fbf
+inspected_commit: 19de55d3b6a460e3a0846f75b3ada9f6342246dd
 admission_label: pending
 ---
 
@@ -16,8 +16,7 @@ Independent inbox-only audit of the open frontier P8-105-REACHABLE-SET-NEGATIVE-
 
 ## Evidence inspected
 
-- Current main HEAD: 4c10ac8723f5371a4ccb9be6caf0d8e55cd43fbf (includes this new claim).
-- Prior claim and review_result files for the same task_id (latest 20261220T0819Z) all conclude pending; no newer resolving artifacts observed.
+- Current main HEAD after claim: 19de55d3b6a460e3a0846f75b3ada9f6342246dd (includes the new claim for this poll; prior review at 20261220T0819Z).
 - agent_review_inbox contains only repeated claims and pending reviews for this task_id; no typed separator contract, flowpipe receipt, or source packet that establishes exclusion of a negative neighborhood over the full ramp.
 - task_queue.md continues to describe the frontier as requiring a typed contract or explicit negative/pending; domain labels and frozen target remain unchanged.
 - No Lean/Julia execution, trajectory sampling, separator construction, source re-hashing, or registry/state/formal-proof mutation performed (strictly respecting the forbidden boundary).
